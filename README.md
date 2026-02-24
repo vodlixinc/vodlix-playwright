@@ -6,10 +6,19 @@ QA test recording repo for [vodlix.com](https://vodlix.com).
 
 ## Setup
 
+> **Prerequisites:** [Node.js LTS](https://nodejs.org) must be installed first.
+
+**Mac / Linux** — open Terminal in this folder:
 ```bash
-npm install
-npx playwright install chromium
+./setup.sh
 ```
+
+**Windows** — open PowerShell in this folder:
+```powershell
+powershell -ExecutionPolicy Bypass -File setup.ps1
+```
+
+The script checks for Node.js, installs npm dependencies, and downloads the Chromium browser automatically.
 
 ---
 
