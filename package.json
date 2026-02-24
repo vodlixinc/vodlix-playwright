@@ -1,5 +1,5 @@
 {
-  "name": "vodlix-playwrite",
+  "name": "vodlix-playwright",
   "version": "1.0.0",
   "description": "Vodlix QA Playwright recording & regression tests",
   "scripts": {
